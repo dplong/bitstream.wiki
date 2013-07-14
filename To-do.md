@@ -27,7 +27,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Miscellaneous
         1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
-        1. Provide an [operator bool overload for ibitstream](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. [Mimick the std::stringstream class hierarchy more closely, including an ios_base analog](http://article.gmane.org/gmane.comp.lib.boost.devel/242626) ([can combine ios_base with basic_ios](http://article.gmane.org/gmane.comp.lib.boost.devel/242635))
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
