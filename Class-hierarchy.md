@@ -1,11 +1,32 @@
 # sstream
 
 * ios_base
+    * basic_ios
+        * basic_istream
+            * basic_iostream
+                * basic_fstream
+                * basic_stringstream
+            * basic_ifstream
+            * basic_istringstream
+        * basic_ostream
+            * basic_iostream
+                * basic_fstream
+                * basic_stringstream
+            * basic_ofstream
+            * basic_ostringstream
     * ios
         * istream
             * iostream
+                * fstream
                 * stringstream
+            * ifstream
+            * istringstream
         * ostream
+            * iostream
+                * fstream
+                * stringstream
+            * ofstream
+            * ostringstream
 
 # bstream
 * ibitstream
