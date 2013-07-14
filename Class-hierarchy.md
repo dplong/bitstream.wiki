@@ -1,31 +1,31 @@
 # C++ STL sstream
-* ios_base
-    * basic_ios
-        * basic_istream
-            * basic_iostream
-                * basic_fstream
-                * basic_stringstream
-            * basic_ifstream
-            * basic_istringstream
-        * basic_ostream
-            * basic_iostream
-                * basic_fstream
-                * basic_stringstream
-            * basic_ofstream
-            * basic_ostringstream
-    * ios
-        * istream
-            * iostream
-                * fstream
-                * stringstream
-            * ifstream
-            * istringstream
-        * ostream
-            * iostream
-                * fstream
-                * stringstream
-            * ofstream
-            * ostringstream
+* ios_base _bits/ios_base_
+    * basic_ios _basic_ios_
+        * basic_istream _istream_
+            * basic_iostream _istream_
+                * basic_fstream _fstream_
+                * basic_stringstream _sstream_
+            * basic_ifstream _fstream_
+            * basic_istringstream _sstream_
+        * basic_ostream _ostream_
+            * basic_iostream _istream_
+                * basic_fstream _fstream_
+                * basic_stringstream _sstream_
+            * basic_ofstream _fstream_
+            * basic_ostringstream _sstream_
+    * ios _ios_
+        * istream _istream_
+            * iostream _iostream_
+                * fstream _fstream_
+                * stringstream _sstream_
+            * ifstream _sstream_
+            * istringstream _sstream_
+        * ostream _ostream_
+            * iostream _iostream_
+                * fstream _fstream_
+                * stringstream _sstream_
+            * ofstream _sstream_
+            * ostringstream _sstream_
 
 # Proposed bstream library
 This is the hierarchy for the proposed bit-stream library, presented in chronological implementation phases.
