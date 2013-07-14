@@ -27,19 +27,20 @@
             * ofstream
             * ostringstream
 
-# Proposed bstream library - Phase I
+# Proposed bstream library
+## Phase I
 * **iob _boost/bitstream/iob.hpp_**
     * **ibstream _boost/bitstream/ibstream.hpp_**
         * **ibitstream _boost/bitstream/bstream.hpp_**
 
-# Proposed bstream library - Phase II
+## Phase II
 * iob _boost/bitstream/iob.hpp_
     * ibstream _boost/bitstream/ibstream.hpp_
         * ibitstream _boost/bitstream/bstream.hpp_
     * **obstream _boost/bitstream/obstream.hpp_**
         * **obitstream _boost/bitstream/bstream.hpp_**
 
-# Proposed bstream library - Phase III
+## Phase III
 * iob _boost/bitstream/iob.hpp_
     * ibstream _boost/bitstream/ibstream.hpp_
         * **iobstream _boost/bitstream/iobstream.hpp_**
@@ -50,7 +51,7 @@
             * **bitstream _boost/bitstream/bstream.hpp_**
         * obitstream _boost/bitstream/bstream.hpp_
 
-# Proposed bstream library - Phase IV
+## Phase IV
 * iob _boost/bitstream/iob.hpp_
     * ibstream _boost/bitstream/ibstream.hpp_
         * iobstream _boost/bitstream/iobstream.hpp_
