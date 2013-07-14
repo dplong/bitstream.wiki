@@ -28,6 +28,8 @@
             * ostringstream
 
 # Proposed bstream library
+This is the hierarchy for the proposed bit-stream library, presented in chronological implementation phases.
+
 ## Phase I
 * **iob _boost/bitstream/iob.hpp_**
     * **ibstream _boost/bitstream/ibstream.hpp_**
