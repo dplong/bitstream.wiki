@@ -7,7 +7,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Packaging
         1. Validate code via Visual Studio 2012 Express on Windows and gcc on Ubuntu
         1. Consolidate code within a single, bstream.hpp file
-        1. Should probably have multiple header files to mirror std::stringstream
     1. Output (already supports input)
         1. Implement
             1. obitstream (analogous to [ostringstream](http://www.cplusplus.com/reference/sstream/ostringstream/))
@@ -27,7 +26,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Miscellaneous
         1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
-        1. [Mimick the std::stringstream class hierarchy more closely, including an ios_base analog](http://article.gmane.org/gmane.comp.lib.boost.devel/242626) ([can combine ios_base with basic_ios](http://article.gmane.org/gmane.comp.lib.boost.devel/242635))
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
     1. Documentation
