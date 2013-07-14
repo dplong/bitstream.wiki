@@ -64,18 +64,3 @@
             * bitstream _boost/bitstream/bstream.hpp_
         * **ofbstream _boost/bitstream/bstream.hpp_**
         * obitstream _boost/bitstream/bstream.hpp_
-
-# Proposed bstream library - Phase V
-* iob _boost/bitstream/iob.hpp_
-    * ibstream _boost/bitstream/ibstream.hpp_
-        * iobstream _boost/bitstream/iobstream.hpp_
-            * fbstream _boost/bitstream/fbstream.hpp_
-            * bitstream _boost/bitstream/bstream.hpp_
-        * ifbstream _boost/bitstream/bstream.hpp_
-        * ibitstream _boost/bitstream/bstream.hpp_
-    * obstream _boost/bitstream/obstream.hpp_
-        * iobstream _boost/bitstream/iobstream.hpp_
-            * fbstream _boost/bitstream/fbstream.hpp_
-            * bitstream _boost/bitstream/bstream.hpp_
-        * ofbstream _boost/bitstream/bstream.hpp_
-        * obitstream _boost/bitstream/bstream.hpp_
