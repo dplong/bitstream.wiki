@@ -1,5 +1,4 @@
-# sstream
-
+# C++ STL sstream
 * ios_base
     * basic_ios
         * basic_istream
@@ -28,5 +27,17 @@
             * ofstream
             * ostringstream
 
-# bstream
-* ibitstream
+# Proposed bstream library
+* iob
+    * ibstream
+        * iobstream
+            * fbstream
+            * bitstream
+        * ifbstream
+        * ibitstream
+    * obstream
+        * iobstream
+            * fbstream
+            * bitstream
+        * ofbstream
+        * obitstream
