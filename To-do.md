@@ -6,7 +6,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Send test code
     1. Packaging
         1. Validate code via Visual Studio 2012 Express on Windows and gcc on Ubuntu
-        1. Consolidate code within a single, bstream.hpp file
     1. Output (already supports input)
         1. Implement
             1. obitstream (analogous to [ostringstream](http://www.cplusplus.com/reference/sstream/ostringstream/))
