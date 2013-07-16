@@ -47,6 +47,10 @@ Uses the following types and values from std::ios_base::
     * beg
     * end
 
+std::streamsize
+std::streampos
+std::streamoff
+
 ## Phase I
 * **iob _boost/bitstream/iob.hpp_**
     * **ibstream _boost/bitstream/ibstream.hpp_**
