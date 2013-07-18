@@ -30,27 +30,6 @@
 # Proposed bstream library
 This is the hierarchy for the proposed bit-stream library, presented in chronological implementation phases.
 
-Uses the following types and values from std::ios_base::
-* iostate
-    * goodbit
-    * badbit
-    * eofbit
-    * failbit
-* openmode
-    * in
-    * out
-    * app
-    * ate
-    * trunk
-* seekdir
-    * cur
-    * beg
-    * end
-
-std::streamsize
-std::streampos
-std::streamoff
-
 ## Phase I
 * **iob _boost/bitstream/iob.hpp_**
     * **ibstream _boost/bitstream/ibstream.hpp_**
@@ -88,3 +67,26 @@ std::streamoff
             * bitstream _boost/bitstream/bstream.hpp_
         * **ofbstream _boost/bitstream/bstream.hpp_**
         * obitstream _boost/bitstream/bstream.hpp_
+
+# Borrowing from std::
+Uses the following types and values from std::ios_base::
+* iostate
+    * goodbit
+    * badbit
+    * eofbit
+    * failbit
+* openmode
+    * in
+    * out
+    * app
+    * ate
+    * trunk
+* seekdir
+    * cur
+    * beg
+    * end
+
+...and these types from std::
+* streamsize
+* streampos
+* streamoff
