@@ -1,9 +1,6 @@
 This is a list of to-do items for the proposed bitstream library. Tentative items are italicised.
 
 1. Code
-    1. For Paul Bristow
-        1. Be able to compile library and run test and tutorial code
-        1. Send test code
     1. Packaging
         1. Validate code via Visual Studio 2012 Express on Windows and gcc on Ubuntu
         1. Replace absolute paths in VS2012 project with relative paths
@@ -24,6 +21,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Platform-independent optimizations
         1. Platform-specific optimizations
     1. Miscellaneous
+        1. Only use BOOST_ASSERT for checking internal coherence, not for external error handling
         1. Copy stream or pass pointer?
         1. Refactor bitbuf to mirror stringbuf, streambuf, etc.
         1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
