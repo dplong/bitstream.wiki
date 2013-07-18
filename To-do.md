@@ -12,8 +12,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Augment
             1. bitbuf to support output
     1. _C bitfield_
-        1. Support it similar to how C++ bitset is already supported
-            1. Unless someone knows a trick, it appears that the number of bits in a bitfield is not accessible, so bitstream cannot support it.
+        1. Support it similar to how C++ bitset is already supported (Unless someone knows a trick, it appears that the number of bits in a bitfield is not accessible, so bitstream cannot support it.)
     1. Endianess
         1. [Little endian](http://article.gmane.org/gmane.comp.lib.boost.devel/242593) (already supports big)
         1. [Switch endianess via stream manipulators, e.g., big and little](http://article.gmane.org/gmane.comp.lib.boost.devel/242593)
@@ -22,6 +21,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Platform-independent optimizations
         1. Platform-specific optimizations
     1. Miscellaneous
+        1. Provide operator>> overloads for other container objects, e.g., std::list. (Can this be done for all of them via template?)
         1. Only use BOOST_ASSERT for checking internal coherence, not for external error handling
         1. Refactor bitbuf to mirror stringbuf, streambuf, etc.
         1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
