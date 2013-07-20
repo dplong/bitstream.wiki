@@ -3,7 +3,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
 
 1. Packaging
     1. Validate code via Visual Studio 2012 Express on Windows and gcc on Ubuntu
-    1. Replace absolute paths in VS2012 project with relative paths
 1. Code
     1. Output (already supports input)
         1. Implement
