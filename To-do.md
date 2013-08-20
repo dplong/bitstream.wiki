@@ -34,7 +34,4 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Reference
 
 # Questions
-1. Okay to call it the more general "bitstream" library rather than, e.g., the "ibitstream" library?
-1. Okay to call the namespace boost::bitstream rather than boost::bstream?
-1. There are several lower-level header files, e.g., iob.hpp, iobmanip.hpp, and ibitstream.hhp. Should they be in the top-level boost directory or tucked away in boost/bitstream? Currently, the only top-level header file is boost/bstream.hpp--analog to sstream--which just includes boost/bitstream/bstream.hpp. If someone wants to use the stream manipulators, he or she has to #include "boost/bitstream/iobmanip.hpp"
 1. Copy stream or pass pointer?
