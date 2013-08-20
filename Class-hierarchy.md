@@ -27,6 +27,12 @@
             * ofstream _sstream_
             * ostringstream _sstream_
 
+* basic_streambuf
+    * basic_stringbuf
+        * stringbuf
+    * basic_filebuf
+        * filebuf
+
 # Proposed bstream library
 This is the hierarchy for the proposed bit-stream library, presented in chronological implementation phases.
 
