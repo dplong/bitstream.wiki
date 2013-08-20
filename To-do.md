@@ -5,11 +5,11 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Validate code via Visual Studio 2012 Express on Windows and gcc on Ubuntu
 1. Code
     1. Output (already supports input)
+        1. Augment
+            1. bitbuf to support output
         1. Implement
             1. obitstream (analogous to [ostringstream](http://www.cplusplus.com/reference/sstream/ostringstream/))
             1. bitstream (output _and_ input; analogous to [stringstream](http://www.cplusplus.com/reference/sstream/stringstream/))
-        1. Augment
-            1. bitbuf to support output
     1. _C bitfield_
         1. Support it similar to how C++ bitset is already supported (Unless someone knows a trick, it appears that the number of bits in a bitfield is not accessible, so bitstream cannot support it.)
     1. Endianess
