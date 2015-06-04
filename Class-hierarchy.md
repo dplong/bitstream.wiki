@@ -1,4 +1,4 @@
-The due date is <FONT style="BACKGROUND-COLOR: yellow">next </FONT>week.
+<span style="background-color: #FFFF00">Yellow text.</span>
 # C++ STL sstream
 * ios_base _bits/ios_base_
     * basic_ios _basic_ios_
