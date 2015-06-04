@@ -1,5 +1,4 @@
-<a href="http://www.google.com/">A Link to Google!</a>
-
+The due date is <FONT style="BACKGROUND-COLOR: yellow">next </FONT>week.
 # C++ STL sstream
 * ios_base _bits/ios_base_
     * basic_ios _basic_ios_
