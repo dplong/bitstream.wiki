@@ -1,6 +1,5 @@
-<span style="background-color: #FFFF00">Yellow text.</span>
 # C++ STL sstream
-* ios_base _bits/ios_base_
+* ios_base _bits/ios_base_ <span style="background-color: #FFFF00">Yellow text.</span>
     * basic_ios _basic_ios_
         * basic_istream _istream_
             * basic_iostream _istream_
