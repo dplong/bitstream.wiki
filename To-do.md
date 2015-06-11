@@ -30,14 +30,10 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Is istream::gvalue() an analogue of a std::istream function? For use solely within class?
         1. Support the other istream::get() overloads.
         1. Should istream::get() return value as int rather than bitfield?
-        1. istream::operator>>() uses vector<>::size() rather than m_repeat.
         1. Re ibitstream:: and obitstream::data(), need to return size somehow, but what if begin bit position is not 0, e.g., for iobitstream/bitstream class? Need (bit) size() and begin bit position accessors?
         1. iob::operator void *() might conflict with the operator bool() definition.
         1. Consider implementing the tie functionality after ostream is implemented. Stubs are currently commented out.
-        1. Need an ostream::setrepeat class.
-        1. How does one "unset" a setrepeat? Maybe it's a one-shot setting that automatically "unsets" after being used?
         1. In addition to extractor/inserter operators for bitset<> container, also support same for vector<bool>?
-        1. Is the static_cast<bitfield>() cast necessary for the T, bool, and bitset<N>, extractors?
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
 1. Documentation
