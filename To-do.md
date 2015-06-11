@@ -33,7 +33,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Re ibitstream:: and obitstream::data(), need to return size somehow, but what if begin bit position is not 0, e.g., for iobitstream/bitstream class? Need (bit) size() and begin bit position accessors?
         1. iob::operator void *() might conflict with the operator bool() definition.
         1. Consider implementing the tie functionality after ostream is implemented. Stubs are currently commented out.
-        1. In addition to extractor/inserter operators for bitset<> container, also support same for vector\<bool\>? (Probably already supported via the vector<T> operators.)
+        1. Support extractor/inserter for list and deque containers (and adaptors, stack, queue, and priority_quere). For C++11, also support array and forward_list containers.
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
 1. Documentation
