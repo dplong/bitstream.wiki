@@ -37,6 +37,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Should bitfield by definable by consumer, e.g., via template? At least support C++11's to_ullong().
         1. Prevent badbit from being set upon eof.
         1. Set eofbit when last read succeeds but hits eof (the _next _read will also set the failbit).
+        1. Why does non-const vector<bool> not compile?
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
 1. Documentation
