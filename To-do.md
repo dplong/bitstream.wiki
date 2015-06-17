@@ -20,7 +20,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Platform-independent optimizations
         1. Platform-specific optimizations
     1. Miscellaneous
-        1. Provide operator>> overloads for other container objects, e.g., std::list. (Can this be done for all of them via template?)
         1. Only use BOOST_ASSERT for checking internal coherence, not for external error handling
         1. _Refactor bitbuf to mirror stringbuf, streambuf, etc._
         1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
