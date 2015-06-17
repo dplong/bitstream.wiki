@@ -33,11 +33,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Re ibitstream:: and obitstream::data(), need to return size somehow, but what if begin bit position is not 0, e.g., for iobitstream/bitstream class? Need (bit) size() and begin bit position accessors?
         1. iob::operator void *() might conflict with the operator bool() definition.
         1. Consider implementing the tie functionality after ostream is implemented. Stubs are currently commented out.
-        1. For C++11, support array and forward_list containers.
-        1. Should bitfield by definable by consumer, e.g., via template? At least support C++11's to_ullong().
-        1. Prevent badbit from being set upon eof.
-        1. Set eofbit when last read succeeds but hits eof (the _next _read will also set the failbit).
-        1. Why does non-const vector<bool> not compile?
     1. _File I/O, such as fbstream, ifbstream, and ofbstream classes_
     1. Boost.Test test suite
 1. Documentation
