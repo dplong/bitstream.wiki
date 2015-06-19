@@ -20,7 +20,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
     1. Miscellaneous
         1. Only use BOOST_ASSERT for checking internal coherence, not for external error handling
         1. _Refactor bitbuf to mirror stringbuf, streambuf, etc._
-        1. [_typedef bitfield to uintmax_t_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. Once ostream is implemented, implement istream::putback() and ostream.putback(), which bridges input and output.
         1. Is istream::gvalue() an analogue of a std::istream function? For use solely within class?
