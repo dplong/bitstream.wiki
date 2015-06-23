@@ -24,7 +24,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Once ostream is implemented, implement istream::putback() and ostream.putback(), which bridges input and output.
         1. Is istream::gvalue() an analogue of a std::istream function? For use solely within class?
         1. Support the other istream::get() overloads.
-        1. Should istream::get() return value as int rather than bitfield?
         1. Consider implementing the tie functionality after ostream is implemented. Stubs are currently commented out.
         1. Is there a more precise way to determine whether one can use the resize() member function on a (container) type rather than testing whether the type has an allocator_type?
         1. How can I determine whether a container type is a sequence container?
