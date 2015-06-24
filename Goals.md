@@ -6,7 +6,7 @@ These are the goals for the proposed bitstream library, in descending importance
 1. Easily extensible by the library authors.
 1. Easily extensible by consumers of the library.
 1. Performance equal to hand-coded bit, byte, word, etc. manipulation.
-1. To increase compatability, require only a C++03 compiler.
+1. To increase compatibility, require only a C++03 compiler.
 
 # Anti-goals
 These are the things to which the library does not aspire, in no particular order.
