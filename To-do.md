@@ -12,7 +12,6 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Platform-independent optimizations
         1. Platform-specific optimizations
     1. Miscellaneous
-        1. _Refactor `bitbuf` to mirror `stringbuf`, `streambuf`, etc._
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. Once `ostream` is implemented, implement `istream::putback()` and `ostream.putback()`, which bridges input and output.
         1. Consider implementing the tie functionality after `ostream` is implemented. Stubs are currently commented out.
