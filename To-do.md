@@ -18,14 +18,11 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. Platform-independent optimizations
         1. Platform-specific optimizations
     1. Miscellaneous
-        1. Only use `BOOST_ASSERT` for checking internal coherence, not for external error handling
         1. _Refactor `bitbuf` to mirror `stringbuf`, `streambuf`, etc._
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. Once `ostream` is implemented, implement `istream::putback()` and `ostream.putback()`, which bridges input and output.
         1. Consider implementing the tie functionality after `ostream` is implemented. Stubs are currently commented out.
-        1. Once `bitbuf` can be written to, flesh out `istream &get(bitbuf &bb)`.
-        1. Is there a more precise way to determine whether one can use the `resize()` member function on a (container) type rather than testing whether the type has an `allocator_type`?
-        1. How can I determine whether a container type is a sequence container?
+        1. Fully implement `istream &get(bitbuf &bb)`.
     1. _File I/O, such as `fbstream`, `ifbstream`, and `ofbstream` classes_
     1. Boost.Test test suite
 1. Documentation
