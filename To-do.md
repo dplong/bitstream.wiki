@@ -15,6 +15,7 @@ This is a list of to-do items for the proposed bitstream library. Tentative item
         1. [_Move away from the std member names towards more intuitive names_](http://article.gmane.org/gmane.comp.lib.boost.devel/242626)
         1. Consider implementing the tie functionality after `ostream` is implemented. Stubs are currently commented out.
         1. Fully implement `istream &get(bitbuf &bb)`.
+        1. Assure that [input and output sequences](http://en.cppreference.com/w/cpp/io/basic_streambuf) work together.
     1. _File I/O, such as `fbstream`, `ifbstream`, and `ofbstream` classes_
     1. Boost.Test test suite
 1. Documentation
